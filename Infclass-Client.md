@@ -3,6 +3,7 @@ Ideas for Infclass Client:
   - custom weapons
   - kill assistant
 - Custom score board (show Classes instead of Clans)
-- Bundle more tiles to allow faster maps download
+- Bundle more `mapres` to allow faster maps download
+- Customize class skins behind what the vanilla allows
 
 Most or all of the features require support from the server.
