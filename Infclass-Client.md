@@ -1,4 +1,6 @@
-Ideas for Infclass Client:
+## Infclass Client roadmap
+
+### Features
 - Custom kill messages
   - Custom weapons (:white_check_mark: more arts needed)
   - Kill assistant (:heavy_check_mark:)
@@ -11,7 +13,11 @@ Ideas for Infclass Client:
 
 Most or all of the features require support from the server.
 
-Legend:
+### Fixes
+- Demo playback (:heavy_check_mark:, upstreaming in progress)
+
+
+## Legend
 - :heavy_check_mark: Done
 - :white_check_mark: Partially done
 - :green_circle: Easy
