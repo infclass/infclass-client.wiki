@@ -1,12 +1,23 @@
 Ideas for Infclass Client:
 - Custom kill messages
-  - Custom weapons (mostly done, more arts needed)
-  - Kill assistant (done)
-- Custom score board (e.g. show Classes instead of Clans) (easy, low priority)
-- Bundle more `mapres` to allow faster maps download (hard, low priority)
-- Customize class skins behind the vanilla skin set (done for `ninja` class)
-- Add icons for effect state (frozen, slowed, poisoned, blinded) (todo)
-- Add icons for available extra objects (white hole, turrets) (todo)
-- Client-side objects like walls, mines, bombs, etc (todo)
+  - Custom weapons (:white_check_mark: more arts needed)
+  - Kill assistant (:heavy_check_mark:)
+- Custom score board (e.g. show Classes instead of Clans) (:green_circle: :arrow_down_small:)
+- Bundle more `mapres` to allow faster maps download (:red_circle: :arrow_double_down: )
+- Customize class skins behind the vanilla skin set (:white_check_mark: done for `ninja` class)
+- Add icons for effect state (frozen, slowed, poisoned, blinded) (:grey_question:)
+- Add icons for available extra objects (white hole, turrets) (:grey_question:)
+- Client-side objects like walls, mines, bombs, etc (:grey_question:)
 
 Most or all of the features require support from the server.
+
+Legend:
+- :heavy_check_mark: Done
+- :white_check_mark: Partially done
+- :green_circle: Easy
+- :yellow_circle: Medium
+- :red_circle: Hard
+- :arrow_double_up: High priority
+- :arrow_down_small: Low priority
+- :arrow_double_down: Lowest priority
+- :grey_question: Details needed
