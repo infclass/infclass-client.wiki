@@ -10,6 +10,7 @@
 - Add icons for effect state (frozen, slowed, poisoned, blinded) (:grey_question:)
 - Add icons for available extra objects (white hole, turrets) (:grey_question:)
 - Client-side objects like walls, mines, bombs, etc (:grey_question:)
+- Add bindings (:grey_question: maybe for `/witch`, maybe for directions and places)
 
 Most or all of the features require support from the server.
 
