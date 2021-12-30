@@ -11,7 +11,7 @@
 - Add icons for available extra objects (white hole, turrets) (:grey_question:)
 - Client-side objects like walls, mines, bombs, etc (:grey_question:)
 - Add bindings (:grey_question: maybe for `/witch`, maybe for directions and places)
-- Proper texture for entities mode (:green_circle:)
+- Proper texture for entities mode (:yellow_circle:)
 - Class menu for entities mode 
 
 Most or all of the features require support from the server.
