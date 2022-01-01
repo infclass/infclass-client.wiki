@@ -13,6 +13,8 @@
 - Add bindings (:grey_question: maybe for `/witch`, maybe for directions and places)
 - Proper texture for entities mode (:yellow_circle:)
 - Class menu for entities mode 
+- Hook protection indicators (e.g. eyes)
+- Entity ownership indicator / indicator for own walls/mines/bombs
 
 Most or all of the features require support from the server.
 
