@@ -15,6 +15,8 @@
 - Class menu for entities mode 
 - Hook protection indicators (e.g. eyes)
 - Entity ownership indicator / indicator for own walls/mines/bombs
+- Bonus zone seconds indicator
+- 'Call witch' progression (disabled -> enabled -> 1/5, 2/5, ...)
 
 Most or all of the features require support from the server.
 
