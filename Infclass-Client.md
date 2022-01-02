@@ -17,6 +17,7 @@
 - Entity ownership indicator / indicator for own walls/mines/bombs
 - Bonus zone seconds indicator
 - 'Call witch' progression (disabled -> enabled -> 1/5, 2/5, ...)
+- Draw hero flag indicator as a part of HUD instead of world
 
 Most or all of the features require support from the server.
 
