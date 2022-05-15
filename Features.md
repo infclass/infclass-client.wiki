@@ -1,0 +1,11 @@
+Infclass client v0.1.4
+- Ghost skin for ghost class
+- Custom skin for ninja class
+- Killer assistance in kill messages
+- Custom weapon icons for kill messages
+- Server-controlled 'forced to spectate' camera mode
+- Infclass-specific binds (see Settings->Controls; the binds enabled only for the infclass gametype)
+- Indicator for own character hook protection status
+- Indicator for own structures (bombs, walls, mines, turrets)
+- Customized Infclass entities texture
+- Custom infected hook appearance
