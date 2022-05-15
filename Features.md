@@ -9,3 +9,4 @@ Infclass client v0.1.4
 - Indicator for own structures (bombs, walls, mines, turrets)
 - Customized Infclass entities texture
 - Custom infected hook appearance
+- Human class menu is visible in entities mode
