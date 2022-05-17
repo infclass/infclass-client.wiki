@@ -1,7 +1,7 @@
 Infclass client v0.1.4
 - Ghost skin for ghost class
 - Custom skin for ninja class
-- Killer assistance in kill messages
+- Kill assistance in kill messages
 - Custom weapon icons for kill messages
 - Server-controlled 'forced to spectate' camera mode
 - Infclass-specific binds (see Settings->Controls; the binds enabled only for the infclass gametype)
